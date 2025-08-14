@@ -1,0 +1,14 @@
+body{
+    background-color: beige;
+}
+h1{
+    color: darkcyan;
+}
+p{
+    color: darkslategray;
+    background-color: lightgoldenrodyellow;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
